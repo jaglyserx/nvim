@@ -42,6 +42,7 @@ vim.pack.add({
     gh("sindrets/diffview.nvim"),
     gh("stevearc/oil.nvim"),
     gh("tpope/vim-fugitive"),
+    gh("lewis6991/gitsigns.nvim"),
     gh("lervag/vimtex"),
     gh("gilion-joel-b/UUID-Generator"),
     gh("folke/snacks.nvim"),
